@@ -6,6 +6,7 @@
   <img alt="Platform: Raspberry Pi" src="https://img.shields.io/badge/platform-Raspberry%20Pi-blue">
   <img alt="UI: English" src="https://img.shields.io/badge/UI-English-informational">
   <a href="LICENSE"><img alt="License: PolyForm NC 1.0.0" src="https://img.shields.io/badge/license-PolyForm%20NC%201.0.0-lightgrey"></a>
+  <a href="https://discord.gg/M7bQbTjmQw"><img alt="Join TechnikWeber on Discord" src="https://img.shields.io/badge/Discord-TechnikWeber-5865F2?logo=discord&amp;logoColor=white"></a>
 </p>
 
 **Reads real dice with a camera.** A Raspberry Pi looks down on the landing area of a dice
